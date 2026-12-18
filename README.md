@@ -27,6 +27,5 @@ Me interesa crear soluciones prácticas de ingeniería de software, enfocándome
 
 ## Contacto
 
-- [GitHub](https://github.com/EricFenix8)
 - [LinkedIn](https://www.linkedin.com/in/eric-adri%C3%A1n-c-960859398)
 - Madrid, España
