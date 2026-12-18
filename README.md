@@ -2,18 +2,16 @@
 
 **Software Engineer** radicado en Madrid, España.
 
-Me interesa crear soluciones prácticas de ingeniería de software, enfocándome principalmente en la inteligencia artificial y los datos. 
+Me interesa crear soluciones prácticas de ingeniería de software, enfocándome principalmente en la inteligencia artificial y los datos.
 
 ## Tecnologías
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-También he trabajado con **EJS** y **Jupyter Notebooks**.
+- **Backend y APIs:** Python, FastAPI, Node.js, Express
+- **Frontend:** JavaScript, React, HTML, CSS, EJS, Tailwind CSS, Vite
+- **Bases de datos:** MySQL, Microsoft SQL Server, DuckDB
+- **IA y búsqueda semántica:** Ollama, Sentence Transformers, FAISS, scikit-learn
+- **Datos y geoespacial:** Jupyter Notebooks, pandas, GeoPandas, H3, r5py, GTFS, OpenStreetMap
+- **Lenguajes y herramientas:** C++, Docker
 
 ## Repositorios públicos
 
@@ -30,4 +28,5 @@ También he trabajado con **EJS** y **Jupyter Notebooks**.
 ## Contacto
 
 - [GitHub](https://github.com/EricFenix8)
+- [LinkedIn](https://www.linkedin.com/in/eric-adri%C3%A1n-c-960859398)
 - Madrid, España
