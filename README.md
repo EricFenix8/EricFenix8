@@ -6,12 +6,12 @@ Me interesa crear soluciones prácticas de ingeniería de software, enfocándome
 
 ## Tecnologías
 
-- **Backend y APIs:** Python, FastAPI, Node.js, Express
+- **Backend y APIs:**  FastAPI, Node.js, Express
 - **Frontend:** JavaScript, React, HTML, CSS, EJS, Tailwind CSS, Vite
 - **Bases de datos:** MySQL, Microsoft SQL Server, DuckDB
 - **IA y búsqueda semántica:** Ollama, Sentence Transformers, FAISS, scikit-learn
 - **Datos y geoespacial:** Jupyter Notebooks, pandas, GeoPandas, H3, r5py, GTFS, OpenStreetMap
-- **Lenguajes y herramientas:** C++, Docker
+- **Lenguajes y herramientas:** Python, C++, Java, IBM RSAD, Docker
 
 ## Repositorios públicos
 
