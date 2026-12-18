@@ -2,7 +2,7 @@
 
 **Software Engineer** radicado en Madrid, España.
 
-Me interesa crear soluciones prácticas combinando ingeniería de software, inteligencia artificial y datos geoespaciales.
+Me interesa crear soluciones prácticas de ingeniería de software, enfocándome principalmente en la inteligencia artificial y los datos. 
 
 ## Tecnologías
 
@@ -20,7 +20,6 @@ También he trabajado con **EJS** y **Jupyter Notebooks**.
 - [**Mapdrid**](https://github.com/EricFenix8/Mapdrid) — Mapas de accesibilidad en Madrid basados en datos abiertos de transporte y OpenStreetMap.
 - [**rag-document-assistant**](https://github.com/EricFenix8/rag-document-assistant) — Asistente de preguntas y respuestas sobre documentos con RAG y búsqueda semántica.
 - [**ai-research-agent**](https://github.com/EricFenix8/ai-research-agent) — Agente de investigación con herramientas para consultar información y realizar cálculos.
-- [**Programacion-Competitiva**](https://github.com/EricFenix8/Programacion-Competitiva) — Soluciones y ejercicios de programación competitiva en C++.
 
 ## Colaboraciones
 
